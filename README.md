@@ -1,7 +1,5 @@
 # AWS Attack & Detection Lab
 
-![AWS Attack & Detection Lab](docs/screenshots/00_cover.png)
-
 I attacked my own AWS account with 8 real cloud attack techniques using [Stratus Red Team](https://stratus-red-team.cloud/), recorded everything with AWS CloudTrail, and wrote SQL detections to catch each attack.
 
 **Result: 8 of 8 attacks detected**, plus a ground-truth comparison that shows which attacker steps my rules did *not* cover.
